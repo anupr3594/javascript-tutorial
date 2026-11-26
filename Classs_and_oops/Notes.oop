@@ -1,0 +1,25 @@
+## oop;
+
+##object
+- collection of properties and methods;
+- tolowercase(), toupeercase() -- alll ara the object;
+
+## why use oop;-- clean and structre apon the code massive code;
+
+
+## parts of oop;
+object literal;
+
+-constructor function;
+-protoypes;
+-class;
+-INSTANCE(new , this);
+
+## 4 pillars;
+* Abstraction; // deatailed hiding;
+* Encapsulation; // wrapping the data;
+*polymmorphism;// // one method many form it is called a olymorphism;
+*inhertance; // // aquire the parent child properties;
+
+
+
