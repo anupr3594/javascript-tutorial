@@ -1,1 +1,1 @@
-const user2 = new user("chaiaurcode", 11, false)
+console.log(anup.createId())
